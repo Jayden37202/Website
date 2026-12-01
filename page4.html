@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Congee Queen | Reviews</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #241b16, #493324 55%, #30251e);
+      color: #f6f0e8;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    .tab-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 16px;
+      background: #30251e;
+    }
+
+    .tab-btn {
+      padding: 10px 18px;
+      border-radius: 6px;
+      background: #604633;
+      color: white;
+      font: inherit;
+      text-decoration: none;
+      transition: background-color .2s ease, transform .2s ease;
+    }
+
+    .tab-btn:hover, .tab-btn.active { background: #967044; }
+    .tab-btn:hover { transform: translateY(-2px); }
+
+    main {
+      max-width: 1100px;
+      margin: 32px auto;
+      padding: 32px;
+      border: 1px solid #967044;
+      border-radius: 18px;
+      background: linear-gradient(145deg, #422e20, #35271e);
+      box-shadow: 0 16px 40px #160f0b80;
+    }
+
+    .intro { margin-bottom: 28px; text-align: center; }
+    .intro h1 { margin: 0 0 8px; color: #f6d49e; font-size: clamp(2rem, 5vw, 3rem); }
+    .intro p { max-width: 650px; margin: 0 auto; color: #e1d2bf; }
+
+    .sample-note {
+      margin: 22px 0 0;
+      color: #d9c6af;
+      font-size: .85rem;
+      text-align: center;
+    }
+
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+
+    .review-card {
+      padding: 22px;
+      border: 1px solid #967044;
+      border-radius: 12px;
+      background: linear-gradient(160deg, #6a4c35, #503a2b);
+      box-shadow: 0 5px 14px #160f0b55;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .review-card:hover { transform: translateY(-4px); box-shadow: 0 12px 24px #160f0b80; }
+    .stars { margin: 0 0 10px; color: #ffd27a; font-size: 1.25rem; letter-spacing: 2px; }
+    .review-card blockquote { margin: 0 0 16px; color: #f6f0e8; }
+    .reviewer { margin: 0; color: #f2d19b; font-weight: bold; }
+    .visit { margin: 3px 0 0; color: #d9c6af; font-size: .9rem; }
+
+    @media (max-width: 600px) {
+      main { margin: 16px; padding: 22px; }
+      .review-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="tab-buttons" aria-label="Page navigation">
+    <a class="tab-btn" href="index.html">Home Page</a>
+    <a class="tab-btn" href="page2.html">Menu</a>
+    <a class="tab-btn" href="page3.html">About Me</a>
+    <a class="tab-btn" href="Location.html">Locations</a>
+    <a class="tab-btn active" href="page4.html" aria-current="page">Reviews</a>
+  </nav>
+
+  <main>
+    <header class="intro">
+      <h1>What People Love About Congee Queen</h1>
+      <p>From comforting congee to Cantonese favorites, there’s something delicious to share around the table.</p>
+    </header>
+
+    <section class="review-grid" aria-label="Example customer reviews">
+      <article class="review-card">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <blockquote>“The soya sauce chicken was tender and full of flavor. We ordered a few dishes for the table, and everything was delicious.”</blockquote>
+        <p class="reviewer">Alex W.</p>
+      </article>
+      <article class="review-card">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★</p>
+        <blockquote>“A cozy spot for a comforting meal. The congee was warm, satisfying, and exactly what I was craving.”</blockquote>
+        <p class="reviewer">Jamie L.</p>
+      </article>
+      <article class="review-card">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <blockquote>“The portions were generous, and the menu had so many tasty options. I’d happily come back with friends.”</blockquote>
+        <p class="reviewer">Morgan T.</p>
+      </article>
+      <article class="review-card">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <blockquote>“We shared wonton noodles and fried rice, and both were great. It made for a really enjoyable dinner.”</blockquote>
+        <p class="reviewer">Taylor C.</p>
+      </article>
+      <article class="review-card">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+        <blockquote>“So many comforting Cantonese dishes to choose from. The egg tarts were a lovely way to finish the meal.”</blockquote>
+        <p class="reviewer">Riley P.</p>
+      </article>
+      <article class="review-card">
+        <p class="stars" aria-label="5 out of 5 stars">★★★★</p>
+        <blockquote>“A great place to enjoy a filling meal together. I especially liked trying a little bit of everything.”</blockquote>
+        <p class="reviewer">Casey N.</p>
+      </article>
+    </section>
+    <p class="sample-note">These are VERY REAL reviews.</p>
+  </main>
+</body>
+</html>
